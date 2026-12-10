@@ -20,21 +20,12 @@
 3. הרץ את השרת: `node server.js`
 4. פתח בדפדפן: `http://localhost:3000`
 
-https://www.football-data.org/
-9358.700@gmail.com
-Your API token: 51910283b0964f4a9ef4be0ced66c701
+## ⚙️ משתני סביבה
+הערכים נשמרים בקובץ `.env` (לא בגיט) ובהגדרות השרת ב-Render. ראו `.env.example`.
 
-https://cloud.mongodb.com/
-Username
-9358700_db_user
-Password
-xIeESg7l17hTt0YG
+- טוקן ל-API של football-data.org
+- מחרוזת חיבור ל-MongoDB Atlas
+- סיסמת Super Admin
 
-Connect to Cluster0
-Username
-yalon
-Password
-Yalon11
-mongodb+srv://yalon:Yalon11@cluster0.kyrptw6.mongodb.net/?appName=Cluster0
-
-https://render.com/
+## 🌐 גרסה חיה
+https://worldcup-friends-betting.onrender.com/
